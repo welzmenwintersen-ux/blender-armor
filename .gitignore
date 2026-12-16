@@ -1,0 +1,12 @@
+# Generated examples and local Blender files
+/build/
+*.blend
+*.blend[0-9]*
+*.blend@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
