@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender 全甲角色与场景精雕"
+  short_description: "从参考图搭建全甲角色与场景，细化叠甲、做旧和布光，检查关节穿插与构图"
+  default_prompt: "用 $blender-armor 按我的参考图制作一名原创全甲角色，先检查比例和站姿，再精修叠甲、材质和场景，交付可编辑的 Blender 工程和预览图。"
