@@ -1,10 +1,15 @@
 # Blender Armor · 中世纪暗黑风格全甲人物建模
 
-一个给 Codex 用的 Blender 建模技能。从参考图搭建全身软衬与分片甲，处理握剑、带刺链锤和罩袍的衔接，再用中性棚光与场景光检查人物。也可以接手已有的 `.blend`，保留用户认可的版本，只修截图指出的部位。
+<p align="center">
+  <a href="examples/sauron.md"><img src="examples/images/sauron/one-ring.webp" width="50%" alt="索伦举起戴戒的右手，铁冠、肩刺和指爪在暮色中分开"></a>
+  <a href="examples/witch-king.md"><img src="examples/images/witch-king/burning-sword.webp" width="47%" alt="安格玛巫王的火剑照亮盔眉、颊甲和肩甲叠刃"></a>
+</p>
 
-![三层肋甲的 Blender 实渲对照。左侧是带 UV 网格的独立曲面，右侧是装配后的蓝黑钢甲与黄铜嵌边](examples/rib_plates.jpg)
+**[索伦](examples/sauron.md)**　·　**[安格玛巫王](examples/witch-king.md)**　·　**[全部图例](examples/README.md)**
 
-*同一组截面，两种查看方式。左边拉开间距，用 UV 格线观察曲面。右边让相邻甲片搭接，沿表面添加黄铜线与铆钉。* [查看生成脚本](examples/rib_plates.py)
+索伦举起魔戒，天光从张开的指缝里透过。安格玛巫王迈出一步，袍摆露出护膝，垂链在靴边打弯。点开两幅图，放大对照同一机位下的白模与成片。
+
+`$blender-armor` 是一个给 Codex 用的 Blender 建模技能。可以从参考图制作分片铠甲、兵器和罩袍，也可以接手已有的 `.blend`，按截图精修局部，用同机位渲染核对改动。
 
 ## 安装
 
@@ -20,7 +25,7 @@
 
 ## 第一次使用
 
-在 Codex 的新对话里输入 `$blender-armor`，附上参考图或工程路径。下面三条可以分别使用。
+在 Codex 的新对话里输入 `$blender-armor`，附上参考图或工程路径。下面四条可以分别使用。
 
 **新建角色**
 
@@ -51,7 +56,11 @@
 
 详细说明见 [技能入口](skills/blender-armor/SKILL.md)、[固定踝点与链环检查](skills/blender-armor/references/fit.md)、[甲片与布料](skills/blender-armor/references/modeling.md)、[材质与镜头](skills/blender-armor/references/lookdev.md) 和 [脚本用法与验收](skills/blender-armor/references/checks.md)。
 
-## 在本地复现封面
+## 在本地搭出三片肋甲
+
+![左侧为拉开间距的三片肋甲和 UV 格线，右侧为搭接后的蓝黑钢、黄铜线和铆钉](examples/rib_plates.jpg)
+
+[生成肋甲](examples/rib_plates.py) · [用白模检查包边与搭接](examples/README.md#在自己的工程里试一次)
 
 下载完整仓库后，在仓库根目录依次运行下面两条命令。`blender` 需在 PATH 中。若使用 PowerShell，也可以把开头的 `blender` 换成 `& 'D:\Blender\blender.exe'`，路径按实际安装位置填写。
 
@@ -74,4 +83,4 @@ blender -b --factory-startup --disable-autoexec --python-exit-code 1 build/rib_p
 
 站姿与链环计算脚本都只读。可直接运行[站姿与链环示例](skills/blender-armor/references/fit.md)来检查输入、单位和输出。
 
-技能面向静态造型与局部活动检查。仓库提供流程、脚本和原创肋甲示例，不包含完整角色模型、第三方参考素材或动画绑定。
+技能面向静态造型与局部活动检查。仓库提供工作流程、脚本、肋甲练习和角色建模图例。索伦与安格玛巫王为非官方角色习作，图例取自 Blender 实渲。完整人物工程、电影素材和动画绑定未随仓库提供。
